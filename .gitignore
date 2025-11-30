@@ -1,0 +1,19 @@
+# Ignore Vosk voice models (huge files)
+voice input modules/
+vosk-model-*/
+vosk-win64-*/
+
+# Ignore log files
+*.log
+
+# Ignore compiled Java files
+*.class
+
+# Ignore IDE stuff
+.vscode/
+bin/
+out/
+
+# Ignore OS junk
+Thumbs.db
+.DS_Store

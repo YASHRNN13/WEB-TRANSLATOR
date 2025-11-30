@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+    <classpathentry kind="src" path="main files"/>
+    <classpathentry kind="lib" path="lib/json-20240303.jar"/>
+    <classpathentry kind="lib" path="lib/vosk-0.3.45.jar"/>
+    <classpathentry kind="lib" path="lib/jna-5.14.0.jar"/>
+    <classpathentry kind="lib" path="lib/mysql-connector-j-9.0.0.jar"/>
+    <classpathentry kind="output" path="bin"/>
+</classpath>
