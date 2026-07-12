@@ -219,5 +219,8 @@ Or choose any license you prefer.
 ---
 
 ## 👨‍💻 Author
-**Vansh**  
+**Vansh
+Yash
+Naavya
+Shlok**  
 Java Developer + Speech/Translation experiments  
