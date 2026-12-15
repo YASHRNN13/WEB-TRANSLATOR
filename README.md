@@ -218,6 +218,3 @@ Or choose any license you prefer.
 
 ---
 
-## 👨‍💻 Author
-**Vansh**  
-Java Developer + Speech/Translation experiments  
